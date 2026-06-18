@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DYXV0Y72FC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DYXV0Y72FC');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracy Huang 黃鶯鶯_album</title>
+<meta name="description" content="黃鶯鶯 Tracy Huang,別名黃露儀,臺灣女歌手,
+黃鶯鶯在第27屆金曲獎（2016年）獲頒「特別貢獻獎」，以表彰她縱橫樂壇數十年，發行超過50張專輯，橫跨中英日三語，並以獨立製作開創新古典、電音等曲風，
+引領潮流，對台灣流行音樂史有深遠貢獻。金曲獎肯定她在<《哭砂》、《夢不到你》等金曲傳唱至今的影響力，以及對音樂產業的開拓與實驗精神。">
+<meta name="keywords" content="Tracy,Tracy Huang,黃鶯鶯,哭砂">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+		<link href='favicon.ico' rel='icon' type='image/x-icon'/>
+    <style>
+        /* Aurora Background */
+        @keyframes auroraMove {
+            0% {
+                background-position: 0% 50%;
+            }
+            25% {
+                background-position: 100% 30%;
+            }
+            50% {
+                background-position: 50% 100%;
+            }
+            75% {
+                background-position: 100% 70%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        
+        .aurora-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 1;
+            background: linear-gradient(
+                135deg,
+                rgba(75, 0, 130, 0.6) 0%,
+                rgba(212, 175, 55, 0.2) 15%,
+                rgba(0, 0, 0, 0.7) 30%,
+                rgba(139, 69, 19, 0.5) 45%,
+                rgba(75, 0, 130, 0.5) 60%,
+                rgba(0, 0, 0, 0.7) 75%,
+                rgba(212, 175, 55, 0.2) 90%,
+                rgba(75, 0, 130, 0.6) 100%
+            );
+            background-size: 500% 500%;
+            animation: auroraMove 20s ease-in-out infinite;
+            opacity: 0.55;
+        }
+        
+        /* Grain Overlay for Cinematic Texture */
+        .grain-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            background-repeat: repeat;
+            mix-blend-mode: overlay;
+        }
+        
+        .grain-overlay::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                repeating-linear-gradient(
+                    0deg,
+                    rgba(255, 255, 255, 0.03) 0px,
+                    transparent 1px,
+                    transparent 2px,
+                    rgba(255, 255, 255, 0.03) 3px
+                ),
+                repeating-linear-gradient(
+                    90deg,
+                    rgba(255, 255, 255, 0.03) 0px,
+                    transparent 1px,
+                    transparent 2px,
+                    rgba(255, 255, 255, 0.03) 3px
+                );
+            opacity: 0.5;
+        }
+        
+        /* Parallax Watermarks */
+        .parallax-watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: -1;
+            pointer-events: none;
+            font-family: 'Inter', 'Arial', sans-serif;
+            font-size: clamp(15rem, 30vw, 25rem);
+            font-weight: 300;
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(212, 175, 55, 0.03);
+            white-space: nowrap;
+            opacity: 0.03;
+            letter-spacing: 0.1em;
+            user-select: none;
+            transition: transform 0.1s ease-out;
+        }
+        
+        .parallax-watermark.watermark-1 {
+            top: 30%;
+            left: 20%;
+            font-size: clamp(12rem, 25vw, 20rem);
+            opacity: 0.02;
+        }
+        
+        .parallax-watermark.watermark-2 {
+            top: 70%;
+            left: 80%;
+            font-size: clamp(10rem, 20vw, 18rem);
+            opacity: 0.015;
+        }
+        
+        @media (max-width: 768px) {
+            .aurora-background {
+                opacity: 0.25;
+                z-index: 0;
+            }
+            
+            .parallax-watermark {
+                font-size: clamp(8rem, 20vw, 15rem);
+            }
+            
+            .parallax-watermark.watermark-1 {
+                font-size: clamp(6rem, 15vw, 12rem);
+            }
+            
+            .parallax-watermark.watermark-2 {
+                font-size: clamp(5rem, 12vw, 10rem);
+            }
+        }
+        
+        /* Staggered Text Animation */
+        .stagger-text {
+            display: inline-block;
+        }
+        
+        .stagger-char {
+            display: inline-block;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: staggerFadeIn 0.6s ease forwards;
+        }
+        
+        @keyframes staggerFadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Editorial Container (same as info.html) */
+        .editorial-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8rem 2rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Editorial Container (same as info.html) */
+        .editorial-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8rem 2rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Editorial Header Style (same as info.html) */
+        .editorial-header {
+            text-align: center;
+            margin-bottom: 6rem;
+            padding-bottom: 4rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .editorial-label {
+            color: #d4af37;
+            font-size: 0.875rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            font-weight: 300;
+            margin-bottom: 1rem;
+        }
+        
+        .editorial-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 300;
+            color: #d4af37;
+            letter-spacing: 0.12em;
+            margin-bottom: 1.5rem;
+        }
+        
+        .editorial-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.125rem;
+            color: rgba(197, 197, 197, 0.8);
+            font-weight: 300;
+            letter-spacing: 0.05em;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .editorial-title .stagger-char {
+            animation-delay: calc(var(--char-index) * 0.1s);
+        }
+        
+        .editorial-subtitle .stagger-char {
+            animation-delay: calc(var(--char-index) * 0.03s);
+        }
+        
+        .album-title .stagger-char {
+            animation-delay: calc(var(--char-index) * 0.05s);
+        }
+        
+        @media (max-width: 768px) {
+            .editorial-container {
+                padding: 6rem 1.5rem;
+            }
+            
+            .editorial-header {
+                margin-bottom: 4rem;
+                padding-bottom: 3rem;
+            }
+        }
+        
+        /* ===== MUSIC PLAYER STYLES ===== */
+        .floating-music-player {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 50;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .floating-music-player.collapsed {
+            width: 56px;
+            height: 56px;
+        }
+        
+        .player-minimal-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: rgba(23, 22, 15, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), 0 0 15px rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .player-minimal-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.5), 0 0 25px rgba(212, 175, 55, 0.3);
+            border-color: rgba(212, 175, 55, 0.8);
+        }
+        
+        @keyframes soundWave {
+            0%, 100% { transform: scaleY(0.3); opacity: 0.6; }
+            50% { transform: scaleY(1); opacity: 1; }
+        }
+        
+        .sound-wave {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3px;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .sound-wave-bar {
+            width: 3px;
+            height: 20px;
+            background: linear-gradient(to top, #d4af37, #e6c969);
+            border-radius: 2px;
+            animation: soundWave 1.2s ease-in-out infinite;
+        }
+        
+        .sound-wave-bar:nth-child(1) { animation-delay: 0s; }
+        .sound-wave-bar:nth-child(2) { animation-delay: 0.2s; }
+        .sound-wave-bar:nth-child(3) { animation-delay: 0.4s; }
+        .sound-wave-bar:nth-child(4) { animation-delay: 0.6s; }
+        
+        .floating-music-player.expanded {
+            width: 320px;
+        }
+        
+        .player-expanded {
+            width: 320px;
+            background: rgba(23, 22, 15, 0.95);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6), 0 0 20px rgba(212, 175, 55, 0.15);
+            display: none;
+        }
+        
+        .floating-music-player.expanded .player-expanded {
+            display: block;
+        }
+        
+        .floating-music-player.expanded .player-minimal-btn {
+            display: none;
+        }
+        
+        .player-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        
+        .player-album-art {
+            width: 45px;
+            height: 45px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #d4af37 0%, #b8941f 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+            flex-shrink: 0;
+        }
+        
+        .player-album-art svg {
+            width: 22px;
+            height: 22px;
+            color: #0a0a0a;
+        }
+        
+        .player-info {
+            flex: 1;
+            overflow: hidden;
+        }
+        
+        .player-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            color: #e8e8e8;
+            font-weight: 500;
+            margin-bottom: 0.25rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .player-artist {
+            font-size: 0.8rem;
+            color: rgba(197, 197, 197, 0.6);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .player-btn-play {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #d4af37 0%, #b8941f 100%);
+            color: #0a0a0a;
+            box-shadow: 0 4px 16px rgba(212, 175, 55, 0.4);
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .player-btn-play:hover {
+            background: linear-gradient(135deg, #e6c969 0%, #d4af37 100%);
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+        }
+        
+        .player-btn-play svg {
+            width: 20px;
+            height: 20px;
+        }
+        
+        .player-progress {
+            margin-bottom: 0.75rem;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 4px;
+            background: rgba(197, 197, 197, 0.2);
+            border-radius: 2px;
+            overflow: hidden;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .progress-bar:hover {
+            height: 6px;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #d4af37 0%, #e6c969 100%);
+            width: 0%;
+            transition: width 0.1s linear;
+            position: relative;
+        }
+        
+        .progress-fill::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 10px;
+            height: 10px;
+            background: #d4af37;
+            border-radius: 50%;
+            box-shadow: 0 0 8px rgba(212, 175, 55, 0.6);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .progress-bar:hover .progress-fill::after {
+            opacity: 1;
+        }
+        
+        .progress-time {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.75rem;
+            color: rgba(197, 197, 197, 0.6);
+            margin-top: 0.5rem;
+        }
+        
+        .player-volume {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .volume-toggle {
+            background: none;
+            border: none;
+            color: #c5c5c5;
+            cursor: pointer;
+            padding: 0.25rem;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        
+        .volume-toggle:hover {
+            color: #d4af37;
+        }
+        
+        .volume-toggle svg {
+            width: 18px;
+            height: 18px;
+        }
+        
+        .volume-slider {
+            flex: 1;
+            height: 4px;
+            background: rgba(197, 197, 197, 0.2);
+            border-radius: 2px;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .volume-slider:hover {
+            height: 6px;
+        }
+        
+        .volume-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #d4af37 0%, #e6c969 100%);
+            width: 70%;
+            border-radius: 2px;
+            position: relative;
+        }
+        
+        .volume-fill::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 8px;
+            height: 8px;
+            background: #d4af37;
+            border-radius: 50%;
+            box-shadow: 0 0 6px rgba(212, 175, 55, 0.6);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .volume-slider:hover .volume-fill::after {
+            opacity: 1;
+        }
+        
+        .player-close {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            background: none;
+            border: none;
+            color: rgba(197, 197, 197, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            padding: 0.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+        }
+        
+        .player-close:hover {
+            color: #d4af37;
+        }
+        
+        .player-close svg {
+            width: 18px;
+            height: 18px;
+        }
+        
+        .player-backdrop {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: 49;
+            backdrop-filter: blur(2px);
+            -webkit-backdrop-filter: blur(2px);
+        }
+        
+        @media (max-width: 768px) {
+            .floating-music-player {
+                bottom: 20px;
+                right: 20px;
+                z-index: 50;
+            }
+            
+            .floating-music-player.collapsed {
+                width: 48px;
+                height: 48px;
+            }
+            
+            .player-minimal-btn {
+                width: 48px;
+                height: 48px;
+            }
+            
+            .floating-music-player.expanded {
+                width: auto;
+                min-width: 280px;
+                max-width: calc(100% - 40px);
+            }
+            
+            .player-expanded {
+                width: 100%;
+            }
+            
+            .floating-music-player.expanded .player-backdrop {
+                display: block;
+            }
+        }
+        /* ── Social Icons (fixed bottom-right) ── */
+        .social-icons {
+            position: fixed;
+            bottom: 155px;
+            right: 2rem;
+            z-index: 49;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+        .scroll-to-top { width: 56px !important; height: 56px !important; right: 2rem !important; }
+        .social-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: rgba(23, 22, 15, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #c5c5c5;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4), 0 0 15px rgba(212,175,55,0.2);
+            transition: all 0.3s ease;
+        }
+        .social-icon:hover {
+            color: #d4af37;
+            border-color: rgba(212, 175, 55, 0.9);
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(0,0,0,0.5), 0 0 25px rgba(212,175,55,0.35);
+        }
+        .social-icon svg { width: 19px; height: 19px; }
+        @media (max-width: 768px) {
+            .social-icons { bottom: 140px; right: 20px; }
+            .scroll-to-top { width: 48px !important; height: 48px !important; right: 20px !important; }
+            .social-icon { width: 48px; height: 48px; }
+            .social-icon svg { width: 17px; height: 17px; }
+        }
+
+        /* ── Navbar 透明 + 居中 ── */
+        .navbar {
+            position: relative !important;
+            background-color: transparent !important;
+            background: transparent !important;
+            box-shadow: none !important;
+            border-bottom: none !important;
+        }
+        .nav-container {
+            justify-content: center !important;
+        }
+        .logo h1,
+        .logo h1 .logo-char {
+            color: #e8e8e8;
+        }
+        @keyframes charColorWave {
+            0%, 100% {
+                color: #e8e8e8;
+                text-shadow: none;
+            }
+            50% {
+                color: #d4af37;
+                text-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+            }
+        }
+
+        /* ── Sub Nav (below navbar) ── */
+        .sub-nav {
+            background: rgba(22, 17, 8, 0.18);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: none;
+            padding: 1.4rem 2rem;
+            text-align: center;
+            margin-top: 0;
+            position: sticky;
+            top: 0;
+            z-index: 90;
+            box-shadow: 0 6px 32px rgba(0, 0, 0, 0.18), 0 1px 0 rgba(212, 175, 55, 0.06);
+        }
+        .sub-nav::before,
+        .sub-nav::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(to right,
+                transparent 0%,
+                rgba(212, 175, 55, 0.38) 20%,
+                rgba(212, 175, 55, 0.38) 80%,
+                transparent 100%);
+        }
+        .sub-nav::before { top: 0; }
+        .sub-nav::after  { bottom: 0; }
+        .sub-nav-list {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 4rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .sub-nav-list li a {
+            color: rgba(197, 197, 197, 0.75);
+            text-decoration: none;
+            font-size: 1rem;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            font-weight: 400;
+            transition: color 0.3s ease;
+            position: relative;
+            padding-bottom: 0.3rem;
+        }
+        .sub-nav-list li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 1px;
+            background: #d4af37;
+            transition: width 0.35s ease;
+        }
+        .sub-nav-list li a:hover::after,
+        .sub-nav-list li a.active::after { width: 100%; }
+        .sub-nav-list li a:hover,
+        .sub-nav-list li a.active { color: #d4af37; }
+        .main-content { margin-top: 0 !important; }
+        @media (max-width: 768px) {
+            .sub-nav { position: static; top: auto; margin-top: 0; padding: 0; }
+            .sub-nav-list {
+                flex-direction: column;
+                gap: 0;
+                width: 100%;
+            }
+            .sub-nav-list li {
+                width: 100%;
+                border-bottom: 1px solid rgba(212, 175, 55, 0.12);
+            }
+            .sub-nav-list li:last-child { border-bottom: none; }
+            .sub-nav-list li a {
+                display: block;
+                width: 100%;
+                padding: 1rem 0;
+                font-size: 0.9rem;
+                letter-spacing: 0.22em;
+            }
+            .sub-nav-list li a::after { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Aurora Background -->
+    <div class="aurora-background"></div>
+    
+    <!-- Grain Overlay for Cinematic Texture -->
+    <div class="grain-overlay"></div>
+    
+    <!-- Parallax Watermarks -->
+    <div class="parallax-watermark watermark-1" id="watermark1">TRACY</div>
+    <div class="parallax-watermark watermark-2" id="watermark2">TIMELESS</div>
+    <div class="parallax-watermark" id="watermark3">LEGACY</div>
+    
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="回到頂端">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+    
+    <!-- 導航列 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>
+                        <span class="logo-char">T</span><span class="logo-char">r</span><span class="logo-char">a</span><span class="logo-char">c</span><span class="logo-char">y</span><span class="logo-char">H</span><span class="logo-char">u</span><span class="logo-char">a</span><span class="logo-char">n</span><span class="logo-char">g</span><span class="logo-char">&nbsp;</span><span class="logo-char">黃</span><span class="logo-char">鶯</span><span class="logo-char">鶯</span>
+                    </h1>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sub Navigation - Below Navbar -->
+    <nav class="sub-nav" id="subNav">
+        <ul class="sub-nav-list">
+            <li><a href="index.html">Explore</a></li>
+            <li><a href="album.html" class="active">Album</a></li>
+            <li><a href="info.html">Info</a></li>
+            <li><a href="https://tracyh.lnk.to/Tracy" target="_blank" rel="noopener noreferrer">Music</a></li>
+        </ul>
+    </nav>
+
+    <!-- 作品內容 -->
+    <main class="main-content">
+        <section class="editorial-container">
+            <header class="editorial-header">
+                <p class="editorial-label">Timeless Legacy</p>
+                <h1 class="editorial-title stagger-text" id="pageTitle">曠世經典</h1>
+                <p class="editorial-subtitle stagger-text" id="pageSubtitle">從1970年代至今，持續創新的音樂實踐，遊走於古典優雅與前衛實驗之間，將靈魂深處的悸動化為永恆旋律，黃鶯鶯的每張作品都展現獨特的藝術視角。</p>
+            </header>
+
+        <section class="album-grid">
+            <!-- Album 圖片將由 JavaScript 動態載入 -->
+            </section>
+        </section>
+    </main>
+
+    <!-- 圖片燈箱 -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-gallery" id="lightbox-gallery"></div>
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <a class="prev">&#10094;</a>
+        <a class="next">&#10095;</a>
+    </div>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <p>&copy; 2026 Tracy Club. All rights reserved. <a href="mailto:tony@tracyhuang.com.tw">tony@tracyhuang.com.tw</a></p>
+    </footer>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+        <a href="https://www.facebook.com/huanginging" target="_blank" rel="noopener noreferrer" class="social-icon" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+        </a>
+        <a href="https://www.instagram.com/tracyhuang_ig?igsh=MW5zYmFka3FzMWZkaQ%3D%3D" target="_blank" rel="noopener noreferrer" class="social-icon" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // 專輯描述資料
+        const albumDescriptions = [
+            // 中文專輯
+            { title: '雲河', description: '雲河<br>1974.8　歌林' },
+            { title: '我心深處', description: '我心深處<br>1974.11　歌林' },
+            { title: '忘不掉', description: '忘不掉<br>1975.9　EMI' },
+            { title: 'Feelings', description: 'Feelings<br>1976.6　EMI' },
+            { title: 'Mississippi', description: 'Mississippi<br>1977.1　EMI' },
+            { title: 'Mississippi', description: 'Mississippi<br>1977.1　EMI' },
+            { title: 'IDon\'tWantToTalkAboutIt', description: 'I Don\'t Want To Talk About It<br>1978.10　EMI' },
+            { title: '你是我的夢', description: '你是我的夢<br>1978.1　EMI' },
+            { title: 'Just The Way You Are', description: 'Just The Way You Are<br>1978.7　EMI' },
+            { title: 'TheBestOfTracy', description: 'The Best Of Tracy 新歌加精選<br>1978.12　EMI' },
+            { title: 'Another Goodbye', description: 'Another Goodbye<br>1979.4　EMI' },
+            { title: '愛的淚珠', description: '愛的淚珠<br>1979.9　EMI' },
+            { title: 'Portrait 新歌加精選', description: 'Portrait 新歌加精選<br>1980.4　EMI' },
+            { title: '我祇要你的愛', description: '我祇要你的愛<br>1980.6　EMI' },
+            { title: 'Songs Of The 60\'s', description: 'Songs Of The 60\'s<br>1980.8　EMI' },
+            { title: '黃露儀金曲 新歌加精選', description: '黃露儀金曲 新歌加精選<br>1980.12　EMI' },
+            { title: '黃露儀金曲 新歌加精選', description: '黃露儀金曲 新歌加精選<br>1980.12　EMI' },
+            { title: 'Weekend', description: 'Weekend<br>1981.2　EMI' },
+            { title: '呢喃', description: '呢喃<br>1981.4　EMI' },
+            { title: 'Tracy Goes Country', description: 'Tracy Goes Country<br>1981.10　EMI' },
+            { title: '雁行千里', description: '雁行千里<br>1981.12　EMI' },
+            { title: 'SongsOfThe60\'sVol.2', description: 'Songs Of The 60\'s Vol.2<br>1982.4　EMI' },
+            { title: '只有分離', description: '只有分離<br>1982.10　寶麗金' },
+            { title: '天使之戀', description: '天使之戀<br>1983.4　寶麗金' },
+            { title: 'Changes', description: 'Changes<br>1983.7　寶麗金' },
+            { title: '幾朝風雨', description: '幾朝風雨<br>1983.10　寶麗金' },
+            { title: '紫色的水晶', description: '紫色的水晶<br>1984.6　寶麗金' },
+            { title: '炎夏的夢(粵語)', description: '炎夏的夢(粵語)<br>1984.7　寶麗金' },
+            { title: 'Second Sight', description: 'Second Sight<br>1984.9　寶麗金' },
+            { title: '擁抱', description: '擁抱<br>1985.4　寶麗金' },
+            { title: '黃鶯鶯的柔情', description: '黃鶯鶯的柔情<br>1986.1　寶麗金' },
+            { title: '來自心海的消息', description: '來自心海的消息<br>1986.1　飛碟' },
+            { title: '賭徒', description: '賭徒（玫瑰的故事電影原聲帶）<br>1986.7　飛碟' },
+            { title: 'Paradise In My Heart', description: 'Paradise In My Heart<br>1986.8　飛碟' },
+            { title: 'The Love Inside', description: 'The Love Inside<br>1987.2　飛碟' },
+            { title: '雪在燒', description: '雪在燒<br>1987.8　飛碟' },
+            { title: 'True Devotion', description: 'True Devotion<br>1987.12　飛碟' },
+            { title: '雪在燒(粵語)', description: '雪在燒(粵語)<br>1988.4　華納' },
+            { title: '日安我的愛', description: '日安我的愛<br>1989.1　飛碟' },
+            { title: 'Somewhere In Time', description: 'Somewhere In Time 紅伶心事<br>1989.9　飛碟' },
+            { title: '讓愛自由', description: '讓愛自由<br>1990.7　飛碟' },
+            { title: 'Chariots Of Fire', description: 'Chariots Of Fire 溫柔火戰車<br>1990.12　飛碟' },
+            { title: '葬心', description: '葬心（阮玲玉電影原聲帶）<br>1991.12　翠禧／滾石' },
+            { title: '從心愛你', description: '從心愛你<br>1992.4　翠禧／滾石' },
+            { title: 'Traces Of Love 情畫', description: 'Traces Of Love 情畫<br>1992.9　翠禧／滾石' },
+            { title: '寧願相信', description: '寧願相信<br>1993.12　翠禧／滾石' },
+            { title: 'Escape 乘涼', description: 'Escape 乘涼<br>1994.5　翠禧／滾石' },
+            { title: '春光', description: '春光<br>1995.4　翠禧／EMI' },
+            { title: '花言巧語', description: '花言巧語<br>1996.2　翠禧／EMI' },
+            { title: 'Pure 純純慾動', description: 'Pure 純純慾動<br>1996.5　翠禧／EMI' },
+            { title: '我們啊！我們', description: '我們啊！我們<br>1997.8　翠禧／EMI' },
+            { title: '為愛瘋狂', description: '為愛瘋狂<br>1998.8　翠禧／環球' },
+            { title: 'Tracy Lullaby 搖籃曲', description: 'Tracy Lullaby 搖籃曲<br>2012.6　翠禧／華納<br>（中英經典概念翻唱專輯）' }
+        ];
+
+        // 載入 Album 圖片
+        const albumGrid = document.querySelector('.album-grid');
+        const albumImages = [];
+        
+        // 專輯標題到圖片編號的自訂映射
+        const customImageMap = {
+            'True Devotion': '038',
+            '雪在燒(粵語)': '037',
+            // 與列表順序對調後，仍對應原編號封面／封底檔案
+            '紫色的水晶': '028',
+            '炎夏的夢(粵語)': '027',
+            // 033／034 檔名與此二張在列表中的位置相反
+            'Paradise In My Heart': '033',
+            '賭徒': '034'
+        };
+
+        // 生成 53 張圖片的路徑
+        const skipAlbums = new Set([6, 16]);
+
+        for (let i = 53; i >= 1; i--) {
+            if (skipAlbums.has(i)) continue;
+            const num = i.toString().padStart(3, '0');
+            const desc = albumDescriptions[i - 1] || { 
+                title: `專輯作品 Vol. ${i}`, 
+                description: `這張專輯展現了Tracy在音樂道路上的堅持與熱愛，每一首歌曲都承載著深刻的情感與故事，是樂迷們不可錯過的珍藏之作。` 
+            };
+            
+            // 檢查是否有自訂圖片編號
+            const imageNum = customImageMap[desc.title] || num;
+            const coverSrc = `images/Album/Tracy Album${imageNum}.jpg`;
+            const backCoverSrc = `images/back cover/back cover${imageNum}.jpg`;
+            const gallery = [
+                {
+                    src: coverSrc,
+                    label: '封面'
+                },
+                {
+                    src: backCoverSrc,
+                    label: '封底'
+                }
+            ];
+            
+            albumImages.push({
+                src: gallery[0].src,
+                gallery,
+                title: desc.title,
+                description: desc.description
+            });
+        }
+
+        // 渲染圖片網格
+        albumImages.forEach((album, index) => {
+            const albumItem = document.createElement('div');
+            albumItem.className = 'album-item';
+            albumItem.style.animationDelay = `${(index % 6) * 0.1}s`;
+            
+            // 處理所有區塊的描述，將第一、二、三行分別處理
+            let description = album.description;
+            // 計算 <br> 的數量
+            const brCount = (description.match(/<br>/g) || []).length;
+            
+            if (brCount >= 2) {
+                // 有三行或更多：第一行、第二行、第三行
+                const parts = description.split('<br>');
+                if (parts.length >= 3) {
+                    description = '<span class="first-line">' + parts[0] + '</span><br>' +
+                                 '<span class="second-line">' + parts[1] + '</span><br>' +
+                                 '<span class="third-line">' + parts.slice(2).join('<br>') + '</span>';
+                } else if (parts.length === 2) {
+                    // 如果 split 後只有兩部分，可能是格式問題，按兩行處理
+                    description = '<span class="first-line">' + parts[0] + '</span><br>' +
+                                 '<span class="second-line">' + parts[1] + '</span>';
+                }
+            } else if (brCount === 1) {
+                // 只有兩行：第一行、第二行
+                const parts = description.split('<br>');
+                description = '<span class="first-line">' + parts[0] + '</span><br>' +
+                             '<span class="second-line">' + parts[1] + '</span>';
+            } else {
+                // 只有一行
+                description = '<span class="first-line">' + description + '</span>';
+            }
+            
+            albumItem.innerHTML = `
+                <div class="album-image-wrapper">
+                    <img src="${album.src}" alt="${album.title}" loading="lazy" class="album-image-clickable">
+                </div>
+                <div class="album-content">
+                    <h3 class="stagger-text album-title" data-title="${album.title}">${album.title}</h3>
+                    <p>${description}</p>
+                </div>
+            `;
+            const albumImage = albumItem.querySelector('.album-image-clickable');
+            if (albumImage) {
+                albumImage.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    openLightbox(index, albumImages);
+                });
+            }
+            albumItem.addEventListener('click', () => openLightbox(index, albumImages));
+            albumGrid.appendChild(albumItem);
+            
+            // Apply staggered animation to album title
+            const titleElement = albumItem.querySelector('.album-title');
+            if (titleElement) {
+                staggerText(titleElement, 0.05);
+            }
+        });
+        
+        // Staggered Text Animation Function
+        function staggerText(element, delay = 0.1) {
+            if (!element) return;
+            
+            const text = element.textContent || element.getAttribute('data-title') || '';
+            const chars = text.split('');
+            element.textContent = '';
+            
+            chars.forEach((char, index) => {
+                const span = document.createElement('span');
+                span.className = 'stagger-char';
+                span.textContent = char === ' ' ? '\u00A0' : char;
+                span.style.setProperty('--char-index', index);
+                span.style.animationDelay = `${index * delay}s`;
+                element.appendChild(span);
+            });
+        }
+        
+        // Apply staggered animation to page title and subtitle
+        window.addEventListener('DOMContentLoaded', () => {
+            staggerText(document.getElementById('pageTitle'), 0.1);
+            staggerText(document.getElementById('pageSubtitle'), 0.03);
+        });
+    </script>
+
+
+</body>
+</html>
+
